@@ -1,5 +1,5 @@
 import { useDispatch, useSelector } from "react-redux";
-import { addItem } from "../features/cart/cartSlice";
+import { addItem } from "../features/cart/CartSlice";
 import "./PlantCard.css";
 
 export default function PlantCard({ plant }) {

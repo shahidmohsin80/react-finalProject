@@ -1,6 +1,6 @@
 import Header from "../components/header";
 import { useSelector, useDispatch } from "react-redux";
-import { increase, decrease, remove } from "../features/cart/cartSlice";
+import { increase, decrease, remove } from "../features/cart/CartSlice";
 import { Link } from "react-router-dom";
 import "./CartPage.css";
 
